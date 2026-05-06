@@ -1,0 +1,26 @@
+[0.1.6]
+* Default regular users to Cloudron OIDC-only login and disable public signup.
+* Allow PocketBase OAuth2 account creation while blocking direct user creation.
+* Configure Cloudron's plaintext SMTP relay with LOGIN auth to avoid Go's PLAIN-over-cleartext rejection.
+* Wait for Meilisearch before starting PocketBase migrations.
+* Default new map sessions to OpenHikingMap.
+* Add a Cloudron install helper for deterministic PocketBase secondary domains.
+
+[0.1.5]
+* Move Cloudron OIDC setup from PocketBase JS hooks to a startup API helper.
+* Repair installs where PocketBase data existed before the default superuser was created.
+
+[0.1.4]
+* Create the initial PocketBase superuser automatically on first startup.
+* Configure Cloudron OIDC for PocketBase users through a startup setup helper.
+
+[0.1.3]
+* Bundle Wanderer's PocketBase backend executable in the Cloudron app.
+* Pin upstream Wanderer web and backend images by digest for reproducible builds.
+* Document PocketBase admin setup, backups, and restore compatibility.
+
+[0.1.2]
+* Document using Cloudron's PocketBase app as the Wanderer backend.
+
+[0.1.0]
+* Initial Cloudron package scaffold for wanderer.

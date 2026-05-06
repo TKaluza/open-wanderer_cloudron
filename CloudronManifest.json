@@ -1,0 +1,34 @@
+{
+  "id": "to.wanderer.cloudronapp",
+  "title": "wanderer",
+  "author": "Tim",
+  "description": "file://DESCRIPTION.md",
+  "tagline": "Self-hosted trail database",
+  "version": "0.1.6",
+  "healthCheckPath": "/favicon.png",
+  "httpPort": 3000,
+  "httpPorts": {
+    "POCKETBASE_DOMAIN": {
+      "title": "PocketBase API Domain",
+      "description": "Public domain for Wanderer's bundled PocketBase backend. The web client and admin panel use this origin directly.",
+      "containerPort": 8090,
+      "defaultValue": "wanderer-pb"
+    }
+  },
+  "addons": {
+    "localstorage": {},
+    "sendmail": {},
+    "oidc": {
+      "loginRedirectUri": "/login/redirect",
+      "logoutRedirectUri": "/"
+    }
+  },
+  "manifestVersion": 2,
+  "memoryLimit": 1610612736,
+  "minBoxVersion": "8.0.0",
+  "tags": ["maps", "trails", "gps", "outdoors"],
+  "icon": "file://icon.png",
+  "website": "https://wanderer.to",
+  "contactEmail": "you@example.com",
+  "postInstallMessage": "file://POSTINSTALL.md"
+}
